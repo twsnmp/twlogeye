@@ -115,8 +115,10 @@ func (d *AutoencoderDetector) Fit(vectors [][]float64) error {
 	if rows > 1000 {
 		epochs = 20
 	}
-	if err := net.Fit(mat, mat, epochs); err != nil {
-		return err
+	for e := 1; e <= epochs; e++ {
+		if _, err := net.FitStep(mat, mat); err != nil {
+			return err
+		}
 	}
 
 	d.net = net

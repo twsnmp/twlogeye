@@ -97,8 +97,10 @@ func (d *LSTMDetector) Fit(vectors [][]float64) error {
 	}
 
 	epochs := 20
-	if err := net.Fit(inMat, tgtMat, epochs); err != nil {
-		return err
+	for e := 1; e <= epochs; e++ {
+		if _, err := net.FitStep(inMat, tgtMat); err != nil {
+			return err
+		}
 	}
 
 	d.net = net
