@@ -208,8 +208,8 @@ github.com/mattn/go-localereader v0.0.1/go.mod h1:8fBrzywKY7BI3czFoHkuzRoWE9C+Ei
 github.com/mattn/go-runewidth v0.0.10/go.mod h1:RAqKPSqVFrSLVXbA8x7dzmKdmGzieGRCM46jaSJTDAk=
 github.com/mattn/go-runewidth v0.0.16 h1:E5ScNMtiwvlvB5paMFdw9p4kSQzbXFikJ5SQO6TULQc=
 github.com/mattn/go-runewidth v0.0.16/go.mod h1:Jdepj2loyihRzMpdS35Xk/zdY8IAYHsh153qUoGf23w=
-github.com/mattn/tensai v0.0.35 h1:vrMHDmlDwLwx4E4oILwuiMvrMxkn+2UNaexK3UcQbqU=
-github.com/mattn/tensai v0.0.35/go.mod h1:sHRDPvEMjZzXiI1zP2onldVe/3ZtIsvR/rSYoDInyKA=
+github.com/mattn/tensai v0.0.37 h1:aXUI0XQ2QI616vrXBIsbwPP7OkKxmOz7mXnkYllLPvs=
+github.com/mattn/tensai v0.0.37/go.mod h1:sHRDPvEMjZzXiI1zP2onldVe/3ZtIsvR/rSYoDInyKA=
 github.com/miekg/dns v1.1.68 h1:jsSRkNozw7G/mnmXULynzMNIsgY2dHC8LO6U6Ij2JEA=
 github.com/miekg/dns v1.1.68/go.mod h1:fujopn7TB3Pu3JM69XaawiU0wqjpL9/8xGop5UrTPps=
 github.com/mitchellh/copystructure v1.2.0 h1:vpKXTN4ewci03Vljg/q9QvCGUDttBOGBIa15WveJJGw=
