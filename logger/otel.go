@@ -164,11 +164,13 @@ func createOTelConfig() *otlpreceiver.Config {
 
 	httpCfg := confighttp.NewDefaultServerConfig()
 	if datastore.Config.OTelHTTPPort > 0 {
-		httpCfg.Endpoint = fmt.Sprintf(":%d", datastore.Config.OTelHTTPPort)
+		httpCfg.NetAddr.Endpoint = fmt.Sprintf(":%d", datastore.Config.OTelHTTPPort)
 	}
 	httpCfg.WriteTimeout = 0
 	httpCfg.ReadHeaderTimeout = 0
-	httpCfg.IdleTimeout = 0
+	httpCfg.Keepalive = configoptional.Some(confighttp.KeepaliveServerConfig{
+		IdleTimeout: 0,
+	})
 
 	if datastore.Config.OTelCert != "" && datastore.Config.OTelKey != "" {
 		tlsConfig := configtls.NewDefaultServerConfig()
