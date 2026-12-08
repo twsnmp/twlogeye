@@ -89,7 +89,7 @@ To start with a specific version, specify the tag as follows:
 $docker run --rm -v ./twlogeye:/datastore \
 -p 2055:2055/udp -p 514:514/udp -p 162:162/udp -p 1883:1883 \
 -e TZ=Asia/Tokyo \
-ghcr.io/twsnmp/twlogeye:v0.7.0
+ghcr.io/twsnmp/twlogeye:v0.8.0
 ```
 
 Please create config.yaml.

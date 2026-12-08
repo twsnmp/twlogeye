@@ -81,7 +81,7 @@ ghcr.io/twsnmp/twlogeye:latest
 $docker run --rm -v ./twlogeye:/datastore \
 -p 2055:2055/udp -p 514:514/udp -p 162:162/udp -p 1883:1883 \
 -e TZ=Asia/Tokyo \
-ghcr.io/twsnmp/twlogeye:v0.7.0
+ghcr.io/twsnmp/twlogeye:v0.8.0
 ```
 
 config.yamlを編集してください。
